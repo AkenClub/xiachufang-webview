@@ -21,9 +21,12 @@
 
     function isTopBar(node) {
         const rect = node.getBoundingClientRect();
-        return rect.width >= document.documentElement.clientWidth * 0.7 &&
-            rect.height >= 32 && rect.height <= 150 &&
-            rect.top + window.scrollY <= 120;
+        if (rect.width < document.documentElement.clientWidth * 0.7 ||
+            rect.height < 32 || rect.height > 150) return false;
+        // Back navigation can restore scroll before the bookmark is injected.
+        if (rect.top + window.scrollY <= 120) return true;
+        const position = getComputedStyle(node).position;
+        return (position === "fixed" || position === "sticky") && rect.top <= 120;
     }
 
     function findBar() {
