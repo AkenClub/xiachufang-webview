@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="16.88" android:translateY="16.532"
+        android:scaleX="0.116" android:scaleY="0.116">
+        <path android:name="book" android:fillColor="#FFF0D8"
+            android:pathData="M112 219 C103 175 128 138 177 130 L410 86 Q450 79 460 121 L534 388 Q540 408 525 418 L531 447 Q537 485 494 492 L228 535 Q181 542 171 496 Z" />
+        <path android:name="pages" android:fillColor="@color/launcher_background"
+            android:pathData="M201 500 Q198 476 233 469 L506 425 L509 444 Q514 468 487 473 L231 512 Q204 516 201 500 Z" />
+        <path android:name="bookmark" android:fillColor="#FFB600"
+            android:pathData="M245 493 Q244 486 251 485 L320 474 Q328 473 329 480 L339 561 Q340 573 329 567 L298 549 Q294 546 290 551 L265 576 Q257 583 255 572 Z" />
+        <path android:name="tomato" android:fillColor="#E32618"
+            android:pathData="M198 318 C198 252 241 208 304 207 C389 190 450 222 450 297 C450 364 396 407 319 407 C246 407 198 375 198 318 Z" />
+        <path android:name="leaves" android:fillColor="#00562E"
+            android:pathData="M312 198 Q326 139 352 152 Q365 159 351 176 Q328 206 349 197 C387 179 419 191 411 207 Q407 215 373 221 C408 267 374 286 340 251 Q325 235 320 241 C262 296 239 256 285 218 C217 207 235 159 312 198 Z" />
+    </group>
+</vector>
