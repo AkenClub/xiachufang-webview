@@ -1,0 +1,41 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+**/build/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.apks
+*.hprof
+*.log
+
+# Local SDK and editor settings
+local.properties
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Private signing material
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# Local secrets and exported application data
+.env
+.env.*
+!.env.example
+xiachufang-bookmarks*.json
+xiachufang-scripts*.json
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~

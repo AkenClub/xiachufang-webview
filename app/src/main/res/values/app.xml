@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">下厨房网页</string>
+
+    <color name="paper">#F6F1FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="peach">#FFEAE3</color>
+    <color name="ice">#E1F0FF</color>
+    <color name="dock_surface">#F2FFFFFF</color>
+    <color name="ink">#202336</color>
+    <color name="accent">#1164D7</color>
+    <color name="accent_deep">#084EAE</color>
+    <color name="danger">#A42F39</color>
+    <color name="accent_soft">#E1EFFF</color>
+    <color name="muted">#586176</color>
+    <color name="line">#E6E4EF</color>
+    <color name="field_border">#858EA1</color>
+    <color name="ripple">#221164D7</color>
+    <color name="ripple_on_dark">#33FFFFFF</color>
+
+    <style name="AppTheme.Base" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/peach</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+    </style>
+
+    <style name="AppTheme" parent="AppTheme.Base" />
+</resources>
